@@ -1,0 +1,159 @@
+    1  mkdir DevOps
+    2  git
+    3  sudo apt install git
+    4  sudo git clone https://github.com/Legeni07/devops_keyce.git
+    5  cd devops_keyce/"Tp docker"
+    6  cd devops_keyce/
+    7  cd "Tp docker"
+    8  cd "TP docker"
+    9  docker -v
+   10  sudo sh docker_install.sh
+   11  git init
+   12  cd ..
+   13  git init
+   14  sudo chown -R $USER:$USER ~/DevOps/devops_keyce
+   15  git init
+   16  git add blog-lionel.html
+   17  git add lionel.html
+   18  cd ..
+   19  mkdir webapp
+   20  cd webapp
+   21  nano Dockerfile
+   22  git clone https://github.com/diranetafen/static-website-example.git
+   23  sudo git clone https://github.com/diranetafen/static-website-example.git
+   24  sudo git clone https://github.com/diranetafen/static-website-example.git
+   25  sudo git clone https://github.com/fonolionel/fono_webapp.git
+   26  ls
+   27  sudo docker build -t webapp:v1 .
+   28  sudo docker images
+   29  docker run --name webapp -d -p 80:10 webapp:v1
+   30  sudo docker run --name webapp -d -p 80:10 webapp:v1
+   31  sudo docker run --name webapp -d -p 80:80 webapp:v1
+   32  sudo docker run --name webapp -d -p 80:10 webapp:v1
+   33  docker ps -a
+   34  sudo docker ps -a
+   35  docker start webapp
+   36  sudo docker start webapp
+   37  sudo docker rm webapp
+   38  docker stop webapp
+   39  sudo docker stop webapp
+   40  sudo docker rm webapp
+   41  sudo docker stop webapp
+   42  sudo docker rm -f webapp
+   43  sudo docker run --name webapp -d -p 80:80 webapp:v1
+   44  bash jenkins-install.sh
+   45  cd jenkins-install
+   46  cd ./jenkins-install
+   47  ls
+   48  cd ..
+   49  cd DevOps
+   50  cd devops_keyce/
+   51  ls
+   52  cd jenkins-install/
+   53  ls
+   54  bash jenkins-install.sh
+   55  sudo bash jenkins-install.sh
+   56  java -version
+   57  sudo docker logs jenkins
+   58  sudo docker run -d -p 8080:8080 -p 50000:50000 --name jenkins  -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts
+   59  sudo docker ps
+   60  sudo docker logs jenkins
+   61  sudo docker exec -it jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   62  C:\ProgramData\Jenkins\.jenkins\secrets\initialAdminPassword
+   63  sudo docker ps
+   64  sudo docker exec -it jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   65  sudo docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   66  sudo docker logs jenkins
+   67  sudo docker exec -it jenkins bash
+   68  cat /var/jenkins_home/secrets/initialAdminPassword
+   69  sudo docker ps
+   70  sudo docker exec jenkins ls /var/jenkins_home/secrets/
+   71  sudo docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   72  sudo docker logs jenkins | tail -50
+   73  sudo docker stop jenkins
+   74  sudo docker rm jenkins
+   75  sudo docker run -d -p 8080:8080 -p 50000:50000   --name jenkins   -v jenkins_home:/var/jenkins_home   jenkins/jenkins:lts
+   76  sudo docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   77  sudo docker exec jenkins ls /var/jenkins_home
+   78  sudo docker exec jenkins ls /var/jenkins_home/secrets
+   79  sudo docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   80  sudo cat /var/jenkins_home/secrets/initialAdminPassword
+   81  docker ps
+   82  docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+   83  docker ps
+   84  hostname -I
+   85  docker exec -it -u root jenkins bash
+   86  sudo chmod 666 /var/run/docker.sock
+   87  docker restart jenkins
+   88  docker stop jenkins
+   89  docker rm jenkins
+   90  docker run -d   --name jenkins   -p 8080:8080   -p 50000:50000   -v jenkins_home:/var/jenkins_home   -v /var/run/docker.sock:/var/run/docker.sock   jenkins/jenkins:lts
+   91  docker exec -it -u root jenkins bash
+   92  apt-get update
+   93  apt-get install -y docker.io
+   94  groupadd -f docker
+   95  usermod -aG docker jenkins
+   96  groups jenkins
+   97  exit
+   98  sudo chmod 666 /var/run/docker.sock
+   99  docker exec -it -u root jenkins bash
+  100  cd devops_keyce/
+  101  cd jenkins-install/
+  102  docker exec -it -u root jenkins bash
+  103  sudo chmod 666 /var/run/docker.sock
+  104  docker restart jenkins
+  105  mkdir -p ~/DevOps/devops_keyce/wordpress
+  106  cd ~/DevOps/devops_keyce/wordpress
+  107  nano docker-compose.yml
+  108  docker-compose up -d
+  109  docker compose up -d
+  110  docker compose ps
+  111  mkdir -p ~/DevOps/devops_keyce/odoo
+  112  cd ~/DevOps/devops_keyce/odoo
+  113  nano docker-compose.yml
+  114  docker-compose up -d
+  115  docker compose up -d
+  116  docker ps
+  117  docker exec -it -u root jenkins bash
+  118  sudo chmod 666 /var/run/docker.sock
+  119  docker ps
+  120  docker ps -a | grep webapp
+  121  docker rm -f webapp
+  122  docker run -d --name webapp -p 8090:80 webapp:v1
+  123  docker ps
+  124  ls ~
+  125  ls /mnt/c/Users/COMPUTER STORES/Documents
+  126  cd devops_keyce/jenkins-install/
+  127  docker ps -a
+  128  docker start jenkins
+  129  cd devops_keyce/wordpress/
+  130  docker compose up -d
+  131  cd..
+  132  cd ..
+  133  cd devops_keyce/
+  134  docker ps -a | grep jenkins
+  135  docker start jenkins
+  136  cd ~/computer_stores
+  137  ls ~
+  138  code ~/computer_stores
+  139  code ~/DevOps
+  140  ls ~/DevOps
+  141  cd ~/DevOps
+  142  code .
+  143  mkdir -p ~/DevOps/TP1-Docker
+  144  cd ~/DevOps/TP1-Docker
+  145  ls ~/DevOps
+  146  nano app.py
+  147  nano requirements.txt
+  148  nano Dockerfile
+  149  ls -la
+  150  docker build -t lionel-flask-app .
+  151  docker run -d -p 5000:5000 --name lionel-flask lionel-flask-app
+  152  docker ps
+  153  docker login
+  154  docker tag lionel-flask-app fono22/lionel-flask-app
+  155  docker images
+  156  docker build -t lionel-flask-app .
+  157  docker tag lionel-flask-app fono22/lionel-flask-app
+  158  docker push fono22/lionel-flask-app
+  159  history > ~/DevOps/TP1-Docker/historique_commandes.txt
